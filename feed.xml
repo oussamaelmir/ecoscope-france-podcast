@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 14:43:23 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:01:48 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 30/11/2026 : Négociations alimentaires, budget au Sénat et élections syndicales à la SNCF</title>
+      <description>Au programme aujourd'hui : les négociations commerciales entre industriels et grande distribution débutent demain, avec des demandes de hausses de prix qui pourraient peser sur votre caddie en 2027. Nous ferons également le point sur le budget de l'État, après le vote du Sénat dimanche sur la partie recettes. Et enfin, les résultats des élections syndicales à la SNCF dessinent un nouveau rapport de force entre les organisations de cheminots.</description>
+      <itunes:summary>Au programme aujourd'hui : les négociations commerciales entre industriels et grande distribution débutent demain, avec des demandes de hausses de prix qui pourraient peser sur votre caddie en 2027. Nous ferons également le point sur le budget de l'État, après le vote du Sénat dimanche sur la partie recettes. Et enfin, les résultats des élections syndicales à la SNCF dessinent un nouveau rapport de force entre les organisations de cheminots.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-11-30.mp3" length="5214868" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>325</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 29/11/2026 : Lettre ouverte des patrons sur le budget Sécu, hausse du Smic au 1er décembre, et collectivités locales dans le budget 2027</title>
       <description>Au programme de cet épisode : près de trois cents dirigeants d'entreprises écrivent au président de la République pour demander la suppression d'une mesure du budget de la Sécurité sociale. Le ministre du Travail confirme la hausse du Smic au 1er décembre, avec un coup de pouce inédit depuis 2012. Et le Sénat réduit très fortement l'effort financier demandé aux collectivités locales dans le projet de budget 2027.</description>
