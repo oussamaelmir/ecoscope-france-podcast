@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 17:01:48 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:44 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 01/12/2026 : Budget 2027 et 49.3, voitures électriques en tête des ventes, grève pour les salaires</title>
+      <description>Au programme ce matin : le Premier ministre Sébastien Lecornu n'exclut pas de recourir à l'article 49.3 pour faire adopter le budget 2027 avant Noël. Côté automobile, les voitures électriques passent pour la première fois en tête des ventes de véhicules neufs en France. Et une intersyndicale a mobilisé ce mardi pour les salaires, dans le public comme dans le privé.</description>
+      <itunes:summary>Au programme ce matin : le Premier ministre Sébastien Lecornu n'exclut pas de recourir à l'article 49.3 pour faire adopter le budget 2027 avant Noël. Côté automobile, les voitures électriques passent pour la première fois en tête des ventes de véhicules neufs en France. Et une intersyndicale a mobilisé ce mardi pour les salaires, dans le public comme dans le privé.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-01.mp3" length="4749700" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>296</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 30/11/2026 : Négociations alimentaires, budget au Sénat et élections syndicales à la SNCF</title>
       <description>Au programme aujourd'hui : les négociations commerciales entre industriels et grande distribution débutent demain, avec des demandes de hausses de prix qui pourraient peser sur votre caddie en 2027. Nous ferons également le point sur le budget de l'État, après le vote du Sénat dimanche sur la partie recettes. Et enfin, les résultats des élections syndicales à la SNCF dessinent un nouveau rapport de force entre les organisations de cheminots.</description>
