@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:44 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:09:53 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 03/12/2026 : PLFSS et 49.3, alliance européenne sur l'IA, quatorze nouveaux réacteurs nucléaires</title>
+      <description>Au programme ce matin : le budget de la Sécurité sociale rejeté une nouvelle fois en commission, avec le recours à l'article 49.3 qui se profile dès mardi. Ensuite, Emmanuel Macron réunit huit grands groupes industriels européens à l'Élysée autour de projets communs sur l'intelligence artificielle. Et enfin, la France s'apprête à valider la construction de huit réacteurs nucléaires supplémentaires, pour un total de quatorze nouveaux EPR2.</description>
+      <itunes:summary>Au programme ce matin : le budget de la Sécurité sociale rejeté une nouvelle fois en commission, avec le recours à l'article 49.3 qui se profile dès mardi. Ensuite, Emmanuel Macron réunit huit grands groupes industriels européens à l'Élysée autour de projets communs sur l'intelligence artificielle. Et enfin, la France s'apprête à valider la construction de huit réacteurs nucléaires supplémentaires, pour un total de quatorze nouveaux EPR2.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-03.mp3" length="5387080" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>336</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 01/12/2026 : Budget 2027 et 49.3, voitures électriques en tête des ventes, grève pour les salaires</title>
       <description>Au programme ce matin : le Premier ministre Sébastien Lecornu n'exclut pas de recourir à l'article 49.3 pour faire adopter le budget 2027 avant Noël. Côté automobile, les voitures électriques passent pour la première fois en tête des ventes de véhicules neufs en France. Et une intersyndicale a mobilisé ce mardi pour les salaires, dans le public comme dans le privé.</description>
