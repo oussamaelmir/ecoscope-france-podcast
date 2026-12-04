@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 05:09:53 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:30:26 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 04/12/2026 : SMR nucléaires, LDDS et rebaptême d'Air France-KLM</title>
+      <description>Au programme ce matin : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires, dans le cadre du programme France 2030. La Cour des comptes tire la sonnette d'alarme sur le livret de développement durable et solidaire, le LDDS, et ses cent soixante-cinq milliards d'euros mal fléchés. Et enfin, Air France-KLM change de nom et devient Aravel Group, vingt-deux ans après sa création.</description>
+      <itunes:summary>Au programme ce matin : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires, dans le cadre du programme France 2030. La Cour des comptes tire la sonnette d'alarme sur le livret de développement durable et solidaire, le LDDS, et ses cent soixante-cinq milliards d'euros mal fléchés. Et enfin, Air France-KLM change de nom et devient Aravel Group, vingt-deux ans après sa création.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-04.mp3" length="4994138" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>312</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 03/12/2026 : PLFSS et 49.3, alliance européenne sur l'IA, quatorze nouveaux réacteurs nucléaires</title>
       <description>Au programme ce matin : le budget de la Sécurité sociale rejeté une nouvelle fois en commission, avec le recours à l'article 49.3 qui se profile dès mardi. Ensuite, Emmanuel Macron réunit huit grands groupes industriels européens à l'Élysée autour de projets communs sur l'intelligence artificielle. Et enfin, la France s'apprête à valider la construction de huit réacteurs nucléaires supplémentaires, pour un total de quatorze nouveaux EPR2.</description>
