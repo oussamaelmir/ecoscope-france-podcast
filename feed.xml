@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 14:52:58 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:02:20 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 07/12/2026 : Budget 2027 et 49.3, salaires en deçà de l'inflation, plan à 50 milliards pour les canicules</title>
+      <description>Au programme ce matin : le Premier ministre Sébastien Lecornu ouvre la porte à l'utilisation de l'article 49.3 pour faire passer le budget 2027, et les conséquences que cela pourrait entraîner. Ensuite, les premières négociations annuelles obligatoires sur les salaires révèlent des hausses inférieures à l'inflation. Et enfin, le gouvernement dévoile un plan massif de 50 milliards d'euros pour adapter la France aux vagues de chaleur.</description>
+      <itunes:summary>Au programme ce matin : le Premier ministre Sébastien Lecornu ouvre la porte à l'utilisation de l'article 49.3 pour faire passer le budget 2027, et les conséquences que cela pourrait entraîner. Ensuite, les premières négociations annuelles obligatoires sur les salaires révèlent des hausses inférieures à l'inflation. Et enfin, le gouvernement dévoile un plan massif de 50 milliards d'euros pour adapter la France aux vagues de chaleur.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-07.mp3" length="5290549" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>330</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 06/12/2026 : Budget 2027 en suspens, crédits immobiliers menacés et accord chez Mercedes</title>
       <description>Au programme ce matin : le budget 2027 reste suspendu aux décisions du Rassemblement national, pendant que les retraités attendent de savoir quelles mesures les toucheront concrètement. Ensuite, le patron du Crédit Agricole tire la sonnette d'alarme sur l'avenir des crédits immobiliers à taux fixe. Et enfin, Mercedes-Benz et ses syndicats ont trouvé un accord en Allemagne, avec des conséquences qui résonnent aussi pour la filière automobile française.</description>
