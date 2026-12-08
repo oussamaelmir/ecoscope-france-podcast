@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 17:02:20 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:52:53 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 08/12/2026 : 49.3 sur le budget sécu, 8 nouveaux réacteurs nucléaires, et des stocks de gaz qui fondent</title>
+      <description>Au programme ce mardi : le Premier ministre Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale, avec une revalorisation complète des pensions de retraite mais un avantage fiscal réduit pour les retraités. Emmanuel Macron annonce huit nouveaux réacteurs nucléaires de type EPR 2, avec les sites désormais connus. Et les stocks de gaz français se vident à un rythme préoccupant, ce qui pourrait peser sur les prix de l'énergie cet hiver.</description>
+      <itunes:summary>Au programme ce mardi : le Premier ministre Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale, avec une revalorisation complète des pensions de retraite mais un avantage fiscal réduit pour les retraités. Emmanuel Macron annonce huit nouveaux réacteurs nucléaires de type EPR 2, avec les sites désormais connus. Et les stocks de gaz français se vident à un rythme préoccupant, ce qui pourrait peser sur les prix de l'énergie cet hiver.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-08.mp3" length="5323982" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>332</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 07/12/2026 : Budget 2027 et 49.3, salaires en deçà de l'inflation, plan à 50 milliards pour les canicules</title>
       <description>Au programme ce matin : le Premier ministre Sébastien Lecornu ouvre la porte à l'utilisation de l'article 49.3 pour faire passer le budget 2027, et les conséquences que cela pourrait entraîner. Ensuite, les premières négociations annuelles obligatoires sur les salaires révèlent des hausses inférieures à l'inflation. Et enfin, le gouvernement dévoile un plan massif de 50 milliards d'euros pour adapter la France aux vagues de chaleur.</description>
