@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 16:52:53 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:19:23 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 09/12/2026 : MaPrimeRénov' recentrée, Ubisoft renfloué par Tencent, assurance habitation en hausse</title>
+      <description>Au programme ce matin : MaPrimeRénov' change de visage, les gestes isolés comme la pompe à chaleur ne sont plus financés. Ubisoft reçoit quatre cent quarante-huit millions d'euros du groupe chinois Tencent pour faire face à ses difficultés. Et les primes d'assurance habitation devraient augmenter de cinq à sept pour cent en 2027, après une année noire pour les catastrophes naturelles en France.</description>
+      <itunes:summary>Au programme ce matin : MaPrimeRénov' change de visage, les gestes isolés comme la pompe à chaleur ne sont plus financés. Ubisoft reçoit quatre cent quarante-huit millions d'euros du groupe chinois Tencent pour faire face à ses difficultés. Et les primes d'assurance habitation devraient augmenter de cinq à sept pour cent en 2027, après une année noire pour les catastrophes naturelles en France.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-09.mp3" length="5443096" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>340</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 08/12/2026 : 49.3 sur le budget sécu, 8 nouveaux réacteurs nucléaires, et des stocks de gaz qui fondent</title>
       <description>Au programme ce mardi : le Premier ministre Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale, avec une revalorisation complète des pensions de retraite mais un avantage fiscal réduit pour les retraités. Emmanuel Macron annonce huit nouveaux réacteurs nucléaires de type EPR 2, avec les sites désormais connus. Et les stocks de gaz français se vident à un rythme préoccupant, ce qui pourrait peser sur les prix de l'énergie cet hiver.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-07-23</guid>
       <pubDate>Thu, 23 Jul 2026 07:00:00 +0200</pubDate>
       <itunes:duration>354</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 22/07/2026 : Déficit public en dérapage, Dassault en plein essor, Nestlé cède ses eaux françaises</title>
-      <description>Au programme ce matin : le gouvernement reconnaît que l'objectif de déficit à cinq pour cent du produit intérieur brut est menacé, et évoque des mesures d'économies dans le secteur de la santé. Ensuite, Dassault Aviation affiche un chiffre d'affaires en forte hausse grâce à ses livraisons de Rafale. Et enfin, Nestlé envisagerait de céder la moitié de ses marques d'eaux françaises à un fonds américain.</description>
-      <itunes:summary>Au programme ce matin : le gouvernement reconnaît que l'objectif de déficit à cinq pour cent du produit intérieur brut est menacé, et évoque des mesures d'économies dans le secteur de la santé. Ensuite, Dassault Aviation affiche un chiffre d'affaires en forte hausse grâce à ses livraisons de Rafale. Et enfin, Nestlé envisagerait de céder la moitié de ses marques d'eaux françaises à un fonds américain.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-07-22.mp3" length="5428049" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-07-22</guid>
-      <pubDate>Wed, 22 Jul 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>339</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
