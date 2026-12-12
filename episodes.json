@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-12",
+    "date": "2026-12-12",
+    "title": "ÉcoScope France — 12/12/2026 : Cyberattaque à Bercy, budget 2027 et taxe foncière en hausse",
+    "description": "Au programme ce matin : Bercy subit une nouvelle cyberattaque, quelques mois seulement après un vol massif de données. Côté budget, le gouvernement précise comment seront répartis les quatre milliards d'euros de coupes supplémentaires pour 2027. Et enfin, la taxe foncière devrait encore augmenter l'an prochain pour la quasi-totalité des propriétaires français.",
+    "filename": "ecoscope-2026-12-12.mp3",
+    "bytes": 4993320,
+    "duration": 311
+  },
+  {
     "guid": "ecoscope-2026-12-11",
     "date": "2026-12-11",
     "title": "ÉcoScope France — 11/12/2026 : Budget 49.3, minima sociaux en hausse, ports sous tension",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-07-25.mp3",
     "bytes": 5802526,
     "duration": 362
-  },
-  {
-    "guid": "ecoscope-2026-07-24",
-    "date": "2026-07-24",
-    "title": "ÉcoScope France — 24/07/2026 : Droits de douane américains, franchises médicales et remboursements fiscaux",
-    "description": "Au programme ce matin : Washington annonce une nouvelle vague de droits de douane visant soixante pays, dont les pays européens, avec des conséquences potentielles pour les exportateurs français. Le gouvernement envisage de doubler le plafond annuel des franchises médicales, une mesure qui fait débat. Et enfin, bonne nouvelle pour des millions de ménages : le fisc procède aujourd'hui à des remboursements d'impôt sur le revenu pour près de treize millions de foyers.",
-    "filename": "ecoscope-2026-07-24.mp3",
-    "bytes": 5439315,
-    "duration": 339
   }
 ]

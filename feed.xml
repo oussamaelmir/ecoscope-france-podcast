@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 22:17:55 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:00:42 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 12/12/2026 : Cyberattaque à Bercy, budget 2027 et taxe foncière en hausse</title>
+      <description>Au programme ce matin : Bercy subit une nouvelle cyberattaque, quelques mois seulement après un vol massif de données. Côté budget, le gouvernement précise comment seront répartis les quatre milliards d'euros de coupes supplémentaires pour 2027. Et enfin, la taxe foncière devrait encore augmenter l'an prochain pour la quasi-totalité des propriétaires français.</description>
+      <itunes:summary>Au programme ce matin : Bercy subit une nouvelle cyberattaque, quelques mois seulement après un vol massif de données. Côté budget, le gouvernement précise comment seront répartis les quatre milliards d'euros de coupes supplémentaires pour 2027. Et enfin, la taxe foncière devrait encore augmenter l'an prochain pour la quasi-totalité des propriétaires français.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-12.mp3" length="4993320" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>311</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 11/12/2026 : Budget 49.3, minima sociaux en hausse, ports sous tension</title>
       <description>Au programme ce matin : le gouvernement Lecornu a dégainé le 49.3 sur le budget, et le Rassemblement national a renoncé à censurer, alors qui paiera vraiment l'effort budgétaire ? Nous ferons également le point sur une hausse sensible du nombre de Français bénéficiaires des minima sociaux en 2025. Et enfin, les marins remorqueurs posent un ultimatum au gouvernement : sans accord avant le 15 décembre, les ports français pourraient être de nouveau bloqués juste avant Noël.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-07-25</guid>
       <pubDate>Sat, 25 Jul 2026 07:00:00 +0200</pubDate>
       <itunes:duration>362</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 24/07/2026 : Droits de douane américains, franchises médicales et remboursements fiscaux</title>
-      <description>Au programme ce matin : Washington annonce une nouvelle vague de droits de douane visant soixante pays, dont les pays européens, avec des conséquences potentielles pour les exportateurs français. Le gouvernement envisage de doubler le plafond annuel des franchises médicales, une mesure qui fait débat. Et enfin, bonne nouvelle pour des millions de ménages : le fisc procède aujourd'hui à des remboursements d'impôt sur le revenu pour près de treize millions de foyers.</description>
-      <itunes:summary>Au programme ce matin : Washington annonce une nouvelle vague de droits de douane visant soixante pays, dont les pays européens, avec des conséquences potentielles pour les exportateurs français. Le gouvernement envisage de doubler le plafond annuel des franchises médicales, une mesure qui fait débat. Et enfin, bonne nouvelle pour des millions de ménages : le fisc procède aujourd'hui à des remboursements d'impôt sur le revenu pour près de treize millions de foyers.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-07-24.mp3" length="5439315" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-07-24</guid>
-      <pubDate>Fri, 24 Jul 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>339</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
