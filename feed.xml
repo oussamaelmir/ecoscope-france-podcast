@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 21:00:42 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:25:16 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 13/12/2026 : Budget 2027, aéroports parisiens et prêt de l'État à Duralex</title>
+      <description>Au programme ce matin : le gouvernement précise comment seront répartis les quatre milliards d'euros d'économies supplémentaires dans le budget 2027, avec des suppressions de postes dans l'administration à la clé. Du côté du transport aérien, huit compagnies françaises saisissent le Conseil d'État pour contester l'extension des aéroports parisiens. Et enfin, la marque Duralex obtient un prêt de quatre millions d'euros de l'État, publié ce matin au Journal officiel.</description>
+      <itunes:summary>Au programme ce matin : le gouvernement précise comment seront répartis les quatre milliards d'euros d'économies supplémentaires dans le budget 2027, avec des suppressions de postes dans l'administration à la clé. Du côté du transport aérien, huit compagnies françaises saisissent le Conseil d'État pour contester l'extension des aéroports parisiens. Et enfin, la marque Duralex obtient un prêt de quatre millions d'euros de l'État, publié ce matin au Journal officiel.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-13.mp3" length="4707440" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>294</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 12/12/2026 : Cyberattaque à Bercy, budget 2027 et taxe foncière en hausse</title>
       <description>Au programme ce matin : Bercy subit une nouvelle cyberattaque, quelques mois seulement après un vol massif de données. Côté budget, le gouvernement précise comment seront répartis les quatre milliards d'euros de coupes supplémentaires pour 2027. Et enfin, la taxe foncière devrait encore augmenter l'an prochain pour la quasi-totalité des propriétaires français.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-07-26</guid>
       <pubDate>Sun, 26 Jul 2026 07:00:00 +0200</pubDate>
       <itunes:duration>339</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 25/07/2026 : Remboursements Sécu réduits, salaires réels en berne et course aux data centers</title>
-      <description>Ce matin, trois sujets retiennent notre attention. D'abord, des projets de décrets qui prévoient de réduire encore les remboursements de certains médicaments, de soins dentaires et de dispositifs médicaux. Ensuite, un bilan de l'Organisation de coopération et de développement économiques, l'OCDE, sur les salaires réels en Europe depuis 2021, et la place de la France dans ce tableau. Enfin, les investissements colossaux en jeu pour que la France reste dans la course mondiale aux infrastructures d'intelligence artificielle.</description>
-      <itunes:summary>Ce matin, trois sujets retiennent notre attention. D'abord, des projets de décrets qui prévoient de réduire encore les remboursements de certains médicaments, de soins dentaires et de dispositifs médicaux. Ensuite, un bilan de l'Organisation de coopération et de développement économiques, l'OCDE, sur les salaires réels en Europe depuis 2021, et la place de la France dans ce tableau. Enfin, les investissements colossaux en jeu pour que la France reste dans la course mondiale aux infrastructures d'intelligence artificielle.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-07-25.mp3" length="5802526" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-07-25</guid>
-      <pubDate>Sat, 25 Jul 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>362</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

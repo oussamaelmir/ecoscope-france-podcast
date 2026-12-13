@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-13",
+    "date": "2026-12-13",
+    "title": "ÉcoScope France — 13/12/2026 : Budget 2027, aéroports parisiens et prêt de l'État à Duralex",
+    "description": "Au programme ce matin : le gouvernement précise comment seront répartis les quatre milliards d'euros d'économies supplémentaires dans le budget 2027, avec des suppressions de postes dans l'administration à la clé. Du côté du transport aérien, huit compagnies françaises saisissent le Conseil d'État pour contester l'extension des aéroports parisiens. Et enfin, la marque Duralex obtient un prêt de quatre millions d'euros de l'État, publié ce matin au Journal officiel.",
+    "filename": "ecoscope-2026-12-13.mp3",
+    "bytes": 4707440,
+    "duration": 294
+  },
+  {
     "guid": "ecoscope-2026-12-12",
     "date": "2026-12-12",
     "title": "ÉcoScope France — 12/12/2026 : Cyberattaque à Bercy, budget 2027 et taxe foncière en hausse",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-07-26.mp3",
     "bytes": 5430126,
     "duration": 339
-  },
-  {
-    "guid": "ecoscope-2026-07-25",
-    "date": "2026-07-25",
-    "title": "ÉcoScope France — 25/07/2026 : Remboursements Sécu réduits, salaires réels en berne et course aux data centers",
-    "description": "Ce matin, trois sujets retiennent notre attention. D'abord, des projets de décrets qui prévoient de réduire encore les remboursements de certains médicaments, de soins dentaires et de dispositifs médicaux. Ensuite, un bilan de l'Organisation de coopération et de développement économiques, l'OCDE, sur les salaires réels en Europe depuis 2021, et la place de la France dans ce tableau. Enfin, les investissements colossaux en jeu pour que la France reste dans la course mondiale aux infrastructures d'intelligence artificielle.",
-    "filename": "ecoscope-2026-07-25.mp3",
-    "bytes": 5802526,
-    "duration": 362
   }
 ]
