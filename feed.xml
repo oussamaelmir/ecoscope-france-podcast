@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 20:25:16 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:28:03 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 14/12/2026 : Budget 2027 sous tension, bras de fer sur les péages, Nexity supprime des postes</title>
+      <description>Au programme ce matin : le Premier ministre Sébastien Lecornu dévoile la version définitive du budget 2027, avec des arbitrages qui toucheront directement les ménages et les collectivités. Ensuite, le groupe Vinci et l'État s'affrontent sur une hausse de taxe autoroutière, avec des répercussions possibles sur le prix des péages. Et enfin, le promoteur immobilier Nexity annonce la suppression de quatre cent soixante-quinze postes, nouveau signe de la crise qui frappe la construction neuve.</description>
+      <itunes:summary>Au programme ce matin : le Premier ministre Sébastien Lecornu dévoile la version définitive du budget 2027, avec des arbitrages qui toucheront directement les ménages et les collectivités. Ensuite, le groupe Vinci et l'État s'affrontent sur une hausse de taxe autoroutière, avec des répercussions possibles sur le prix des péages. Et enfin, le promoteur immobilier Nexity annonce la suppression de quatre cent soixante-quinze postes, nouveau signe de la crise qui frappe la construction neuve.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-14.mp3" length="5409645" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>338</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 13/12/2026 : Budget 2027, aéroports parisiens et prêt de l'État à Duralex</title>
       <description>Au programme ce matin : le gouvernement précise comment seront répartis les quatre milliards d'euros d'économies supplémentaires dans le budget 2027, avec des suppressions de postes dans l'administration à la clé. Du côté du transport aérien, huit compagnies françaises saisissent le Conseil d'État pour contester l'extension des aéroports parisiens. Et enfin, la marque Duralex obtient un prêt de quatre millions d'euros de l'État, publié ce matin au Journal officiel.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-07-27</guid>
       <pubDate>Mon, 27 Jul 2026 07:00:00 +0200</pubDate>
       <itunes:duration>295</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 26/07/2026 : Dépense publique record, droits de douane américains et Fnac-Darty en mutation</title>
-      <description>Au programme ce matin : la France redevient le pays qui dépense le plus en proportion de son produit intérieur brut dans toute l'Union européenne. Outre-Atlantique, Donald Trump relance un nouveau mur de droits de douane contre une soixantaine de pays, et l'Europe reste sous pression. Enfin, Fnac-Darty confirme un virage stratégique vers les services face à une consommation en berne chez les ménages français.</description>
-      <itunes:summary>Au programme ce matin : la France redevient le pays qui dépense le plus en proportion de son produit intérieur brut dans toute l'Union européenne. Outre-Atlantique, Donald Trump relance un nouveau mur de droits de douane contre une soixantaine de pays, et l'Europe reste sous pression. Enfin, Fnac-Darty confirme un virage stratégique vers les services face à une consommation en berne chez les ménages français.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-07-26.mp3" length="5430126" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-07-26</guid>
-      <pubDate>Sun, 26 Jul 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>339</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
