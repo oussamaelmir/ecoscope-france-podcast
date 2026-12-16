@@ -26,15 +26,15 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 01:41:18 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:37:03 +0100</lastBuildDate>
     <item>
-      <title>ÉcoScope France — 16/12/2026 : Budget 2027, salaires sous le SMIC et passoires thermiques</title>
-      <description>Au programme de cet épisode : le budget 2027 est adopté, et il prévoit des hausses de prélèvements qui toucheront retraités, familles et entreprises, ainsi que des coupes dans des lignes de train régional. Ensuite, nous parlerons des cent quarante-sept secteurs professionnels où les salaires minimaux restent en dessous du SMIC, avec une échéance dépassée hier pour ouvrir des négociations. Et enfin, les passoires thermiques, ces logements classés F ou G sur l'étiquette énergie, qui voient leurs prix reculer fortement dans un marché immobilier sous tension.</description>
-      <itunes:summary>Au programme de cet épisode : le budget 2027 est adopté, et il prévoit des hausses de prélèvements qui toucheront retraités, familles et entreprises, ainsi que des coupes dans des lignes de train régional. Ensuite, nous parlerons des cent quarante-sept secteurs professionnels où les salaires minimaux restent en dessous du SMIC, avec une échéance dépassée hier pour ouvrir des négociations. Et enfin, les passoires thermiques, ces logements classés F ou G sur l'étiquette énergie, qui voient leurs prix reculer fortement dans un marché immobilier sous tension.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-16.mp3" length="5714300" type="audio/mpeg"/>
+      <title>ÉcoScope France — 16/12/2026 : Budget adopté en nouvelle lecture, crise du bâtiment et data centers sous pression</title>
+      <description>Au programme ce soir : le budget de l'État et celui de la Sécurité sociale franchissent une nouvelle étape au Parlement, avec des mesures fiscales concrètes pour les ménages et les entreprises. La Fédération française du bâtiment alerte sur trente mille emplois supplémentaires menacés l'an prochain. Et dans le numérique, l'intercommunalité Plaine Commune suspend l'installation de nouveaux centres de données, tandis qu'une grève inédite frappe les sites d'OVHcloud.</description>
+      <itunes:summary>Au programme ce soir : le budget de l'État et celui de la Sécurité sociale franchissent une nouvelle étape au Parlement, avec des mesures fiscales concrètes pour les ménages et les entreprises. La Fédération française du bâtiment alerte sur trente mille emplois supplémentaires menacés l'an prochain. Et dans le numérique, l'intercommunalité Plaine Commune suspend l'installation de nouveaux centres de données, tandis qu'une grève inédite frappe les sites d'OVHcloud.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-16.mp3" length="5585616" type="audio/mpeg"/>
       <guid isPermaLink="false">ecoscope-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>357</itunes:duration>
+      <itunes:duration>349</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
