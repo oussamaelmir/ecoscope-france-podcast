@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 22:28:03 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:41:18 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 16/12/2026 : Budget 2027, salaires sous le SMIC et passoires thermiques</title>
+      <description>Au programme de cet épisode : le budget 2027 est adopté, et il prévoit des hausses de prélèvements qui toucheront retraités, familles et entreprises, ainsi que des coupes dans des lignes de train régional. Ensuite, nous parlerons des cent quarante-sept secteurs professionnels où les salaires minimaux restent en dessous du SMIC, avec une échéance dépassée hier pour ouvrir des négociations. Et enfin, les passoires thermiques, ces logements classés F ou G sur l'étiquette énergie, qui voient leurs prix reculer fortement dans un marché immobilier sous tension.</description>
+      <itunes:summary>Au programme de cet épisode : le budget 2027 est adopté, et il prévoit des hausses de prélèvements qui toucheront retraités, familles et entreprises, ainsi que des coupes dans des lignes de train régional. Ensuite, nous parlerons des cent quarante-sept secteurs professionnels où les salaires minimaux restent en dessous du SMIC, avec une échéance dépassée hier pour ouvrir des négociations. Et enfin, les passoires thermiques, ces logements classés F ou G sur l'étiquette énergie, qui voient leurs prix reculer fortement dans un marché immobilier sous tension.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-16.mp3" length="5714300" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>357</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 14/12/2026 : Budget 2027 sous tension, bras de fer sur les péages, Nexity supprime des postes</title>
       <description>Au programme ce matin : le Premier ministre Sébastien Lecornu dévoile la version définitive du budget 2027, avec des arbitrages qui toucheront directement les ménages et les collectivités. Ensuite, le groupe Vinci et l'État s'affrontent sur une hausse de taxe autoroutière, avec des répercussions possibles sur le prix des péages. Et enfin, le promoteur immobilier Nexity annonce la suppression de quatre cent soixante-quinze postes, nouveau signe de la crise qui frappe la construction neuve.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-07-28</guid>
       <pubDate>Tue, 28 Jul 2026 07:00:00 +0200</pubDate>
       <itunes:duration>337</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 27/07/2026 : EPR2, TotalEnergies en appel et Fibre Excellence devant le tribunal</title>
-      <description>Au programme ce matin : EDF s'associe à Technip Energies pour tenir le cap de son premier réacteur EPR2 d'ici 2038. TotalEnergies fait appel d'un jugement qui l'obligeait à intégrer les émissions de ses clients dans son plan climatique. Et le tribunal de commerce de Toulouse examine une offre de reprise pour Fibre Excellence, le dernier grand fabricant français de pâte à papier marchande.</description>
-      <itunes:summary>Au programme ce matin : EDF s'associe à Technip Energies pour tenir le cap de son premier réacteur EPR2 d'ici 2038. TotalEnergies fait appel d'un jugement qui l'obligeait à intégrer les émissions de ses clients dans son plan climatique. Et le tribunal de commerce de Toulouse examine une offre de reprise pour Fibre Excellence, le dernier grand fabricant français de pâte à papier marchande.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-07-27.mp3" length="4735450" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-07-27</guid>
-      <pubDate>Mon, 27 Jul 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>295</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

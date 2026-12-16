@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-16",
+    "date": "2026-12-16",
+    "title": "ÉcoScope France — 16/12/2026 : Budget 2027, salaires sous le SMIC et passoires thermiques",
+    "description": "Au programme de cet épisode : le budget 2027 est adopté, et il prévoit des hausses de prélèvements qui toucheront retraités, familles et entreprises, ainsi que des coupes dans des lignes de train régional. Ensuite, nous parlerons des cent quarante-sept secteurs professionnels où les salaires minimaux restent en dessous du SMIC, avec une échéance dépassée hier pour ouvrir des négociations. Et enfin, les passoires thermiques, ces logements classés F ou G sur l'étiquette énergie, qui voient leurs prix reculer fortement dans un marché immobilier sous tension.",
+    "filename": "ecoscope-2026-12-16.mp3",
+    "bytes": 5714300,
+    "duration": 357
+  },
+  {
     "guid": "ecoscope-2026-12-14",
     "date": "2026-12-14",
     "title": "ÉcoScope France — 14/12/2026 : Budget 2027 sous tension, bras de fer sur les péages, Nexity supprime des postes",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-07-28.mp3",
     "bytes": 5399169,
     "duration": 337
-  },
-  {
-    "guid": "ecoscope-2026-07-27",
-    "date": "2026-07-27",
-    "title": "ÉcoScope France — 27/07/2026 : EPR2, TotalEnergies en appel et Fibre Excellence devant le tribunal",
-    "description": "Au programme ce matin : EDF s'associe à Technip Energies pour tenir le cap de son premier réacteur EPR2 d'ici 2038. TotalEnergies fait appel d'un jugement qui l'obligeait à intégrer les émissions de ses clients dans son plan climatique. Et le tribunal de commerce de Toulouse examine une offre de reprise pour Fibre Excellence, le dernier grand fabricant français de pâte à papier marchande.",
-    "filename": "ecoscope-2026-07-27.mp3",
-    "bytes": 4735450,
-    "duration": 295
   }
 ]
