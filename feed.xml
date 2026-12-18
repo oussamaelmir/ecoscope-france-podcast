@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 12:13:45 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:46:39 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 18/12/2026 : Dette publique à la hausse, Stellantis à l'arrêt et budget 2027 sur le fil</title>
+      <description>Au programme ce matin : la dette publique française atteint un nouveau sommet à cent dix-neuf virgule six pour cent du produit intérieur brut. Stellantis suspend quarante pour cent de ses usines en Europe et aux États-Unis, avec des conséquences directes pour les sites de Sochaux et de Mulhouse. Et le budget 2027 est sur le point d'être adopté définitivement, après le renoncement du Rassemblement national à déposer une motion de censure.</description>
+      <itunes:summary>Au programme ce matin : la dette publique française atteint un nouveau sommet à cent dix-neuf virgule six pour cent du produit intérieur brut. Stellantis suspend quarante pour cent de ses usines en Europe et aux États-Unis, avec des conséquences directes pour les sites de Sochaux et de Mulhouse. Et le budget 2027 est sur le point d'être adopté définitivement, après le renoncement du Rassemblement national à déposer une motion de censure.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-18.mp3" length="5095752" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>318</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 17/12/2026 : Budget récessif, taxe rétroactive sur les indemnités et amende record pour LCL</title>
       <description>Au programme ce matin : le budget 2027 fait débat, entre risque récessif pointé par des économistes et fronde de sénateurs en colère contre les économies imposées aux collectivités locales. Ensuite, une mesure du même budget pourrait surprendre des salariés déjà licenciés en 2026 : une taxe sur certaines indemnités de rupture de contrat, avec effet rétroactif. Et enfin, le gendarme boursier sanctionne la banque LCL d'une amende de 7 millions d'euros pour des manquements dans la gestion des portefeuilles de ses clients.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-07-30</guid>
       <pubDate>Thu, 30 Jul 2026 07:00:00 +0200</pubDate>
       <itunes:duration>305</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 29/07/2026 : Incendies en Gironde, décision de la Fed et ce qui change en août</title>
-      <description>Au programme ce matin : les incendies en Gironde continuent de peser lourdement sur l'économie locale, avec des centaines d'entreprises à l'arrêt et les transports ferroviaires perturbés. Ensuite, nous suivrons la décision très attendue de la banque centrale américaine sur ses taux directeurs, une décision qui concerne aussi les marchés européens. Et enfin, nous ferons le point sur les changements concrets qui entrent en vigueur dès le premier août : tarifs de l'électricité, taux du Livret A et nouvelles règles sur le démarchage téléphonique.</description>
-      <itunes:summary>Au programme ce matin : les incendies en Gironde continuent de peser lourdement sur l'économie locale, avec des centaines d'entreprises à l'arrêt et les transports ferroviaires perturbés. Ensuite, nous suivrons la décision très attendue de la banque centrale américaine sur ses taux directeurs, une décision qui concerne aussi les marchés européens. Et enfin, nous ferons le point sur les changements concrets qui entrent en vigueur dès le premier août : tarifs de l'électricité, taux du Livret A et nouvelles règles sur le démarchage téléphonique.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-07-29.mp3" length="5732703" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-07-29</guid>
-      <pubDate>Wed, 29 Jul 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>358</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

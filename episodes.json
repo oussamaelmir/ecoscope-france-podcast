@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-18",
+    "date": "2026-12-18",
+    "title": "ÉcoScope France — 18/12/2026 : Dette publique à la hausse, Stellantis à l'arrêt et budget 2027 sur le fil",
+    "description": "Au programme ce matin : la dette publique française atteint un nouveau sommet à cent dix-neuf virgule six pour cent du produit intérieur brut. Stellantis suspend quarante pour cent de ses usines en Europe et aux États-Unis, avec des conséquences directes pour les sites de Sochaux et de Mulhouse. Et le budget 2027 est sur le point d'être adopté définitivement, après le renoncement du Rassemblement national à déposer une motion de censure.",
+    "filename": "ecoscope-2026-12-18.mp3",
+    "bytes": 5095752,
+    "duration": 318
+  },
+  {
     "guid": "ecoscope-2026-12-17",
     "date": "2026-12-17",
     "title": "ÉcoScope France — 17/12/2026 : Budget récessif, taxe rétroactive sur les indemnités et amende record pour LCL",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-07-30.mp3",
     "bytes": 4895896,
     "duration": 305
-  },
-  {
-    "guid": "ecoscope-2026-07-29",
-    "date": "2026-07-29",
-    "title": "ÉcoScope France — 29/07/2026 : Incendies en Gironde, décision de la Fed et ce qui change en août",
-    "description": "Au programme ce matin : les incendies en Gironde continuent de peser lourdement sur l'économie locale, avec des centaines d'entreprises à l'arrêt et les transports ferroviaires perturbés. Ensuite, nous suivrons la décision très attendue de la banque centrale américaine sur ses taux directeurs, une décision qui concerne aussi les marchés européens. Et enfin, nous ferons le point sur les changements concrets qui entrent en vigueur dès le premier août : tarifs de l'électricité, taux du Livret A et nouvelles règles sur le démarchage téléphonique.",
-    "filename": "ecoscope-2026-07-29.mp3",
-    "bytes": 5732703,
-    "duration": 358
   }
 ]
