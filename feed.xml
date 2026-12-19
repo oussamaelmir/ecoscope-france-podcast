@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 11:46:39 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:17:49 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 19/12/2026 : Budget 2027 adopté, vente de SFR et pouvoir d'achat des salariés</title>
+      <description>Au programme de cet épisode : le budget 2027 est définitivement adopté, avec des conséquences concrètes dès le 1er janvier pour les ménages et les entreprises. Ensuite, un accord engageant est signé pour la vente de SFR à trois opérateurs pour plus de vingt milliards d'euros. Et enfin, une étude sur sept millions et demi de bulletins de salaire révèle que plus d'un salarié sur trois du secteur privé a perdu du pouvoir d'achat depuis 2021.</description>
+      <itunes:summary>Au programme de cet épisode : le budget 2027 est définitivement adopté, avec des conséquences concrètes dès le 1er janvier pour les ménages et les entreprises. Ensuite, un accord engageant est signé pour la vente de SFR à trois opérateurs pour plus de vingt milliards d'euros. Et enfin, une étude sur sept millions et demi de bulletins de salaire révèle que plus d'un salarié sur trois du secteur privé a perdu du pouvoir d'achat depuis 2021.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-19.mp3" length="5456845" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>340</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 18/12/2026 : Dette publique à la hausse, Stellantis à l'arrêt et budget 2027 sur le fil</title>
       <description>Au programme ce matin : la dette publique française atteint un nouveau sommet à cent dix-neuf virgule six pour cent du produit intérieur brut. Stellantis suspend quarante pour cent de ses usines en Europe et aux États-Unis, avec des conséquences directes pour les sites de Sochaux et de Mulhouse. Et le budget 2027 est sur le point d'être adopté définitivement, après le renoncement du Rassemblement national à déposer une motion de censure.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-07-31</guid>
       <pubDate>Fri, 31 Jul 2026 07:00:00 +0200</pubDate>
       <itunes:duration>345</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 30/07/2026 : Fed, incendies en Gironde et luxe français</title>
-      <description>Au programme ce matin : la Réserve fédérale américaine maintient ses taux malgré une inflation persistante, et cette décision fait des vagues bien au-delà des États-Unis. En Gironde, les incendies pèsent lourdement sur l'économie locale, avec des dizaines de milliers de salariés toujours dans l'incapacité de travailler. Et enfin, le titre Hermès a chuté de onze pour cent en une séance à Paris, ravivant les interrogations sur l'avenir du luxe français.</description>
-      <itunes:summary>Au programme ce matin : la Réserve fédérale américaine maintient ses taux malgré une inflation persistante, et cette décision fait des vagues bien au-delà des États-Unis. En Gironde, les incendies pèsent lourdement sur l'économie locale, avec des dizaines de milliers de salariés toujours dans l'incapacité de travailler. Et enfin, le titre Hermès a chuté de onze pour cent en une séance à Paris, ravivant les interrogations sur l'avenir du luxe français.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-07-30.mp3" length="4895896" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-07-30</guid>
-      <pubDate>Thu, 30 Jul 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>305</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

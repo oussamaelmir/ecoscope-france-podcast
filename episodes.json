@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-19",
+    "date": "2026-12-19",
+    "title": "ÉcoScope France — 19/12/2026 : Budget 2027 adopté, vente de SFR et pouvoir d'achat des salariés",
+    "description": "Au programme de cet épisode : le budget 2027 est définitivement adopté, avec des conséquences concrètes dès le 1er janvier pour les ménages et les entreprises. Ensuite, un accord engageant est signé pour la vente de SFR à trois opérateurs pour plus de vingt milliards d'euros. Et enfin, une étude sur sept millions et demi de bulletins de salaire révèle que plus d'un salarié sur trois du secteur privé a perdu du pouvoir d'achat depuis 2021.",
+    "filename": "ecoscope-2026-12-19.mp3",
+    "bytes": 5456845,
+    "duration": 340
+  },
+  {
     "guid": "ecoscope-2026-12-18",
     "date": "2026-12-18",
     "title": "ÉcoScope France — 18/12/2026 : Dette publique à la hausse, Stellantis à l'arrêt et budget 2027 sur le fil",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-07-31.mp3",
     "bytes": 5523335,
     "duration": 345
-  },
-  {
-    "guid": "ecoscope-2026-07-30",
-    "date": "2026-07-30",
-    "title": "ÉcoScope France — 30/07/2026 : Fed, incendies en Gironde et luxe français",
-    "description": "Au programme ce matin : la Réserve fédérale américaine maintient ses taux malgré une inflation persistante, et cette décision fait des vagues bien au-delà des États-Unis. En Gironde, les incendies pèsent lourdement sur l'économie locale, avec des dizaines de milliers de salariés toujours dans l'incapacité de travailler. Et enfin, le titre Hermès a chuté de onze pour cent en une séance à Paris, ravivant les interrogations sur l'avenir du luxe français.",
-    "filename": "ecoscope-2026-07-30.mp3",
-    "bytes": 4895896,
-    "duration": 305
   }
 ]
