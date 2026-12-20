@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-20",
+    "date": "2026-12-20",
+    "title": "ÉcoScope France — 20/12/2026 : Cyberattaques majeures, budget immobilier 2027 et gels de crédits en vue",
+    "description": "Au programme ce matin : deux cyberattaques d'ampleur touchent Leclerc et le Crédit Mutuel Arkéa, avec un préjudice réévalué à deux cent vingt millions d'euros pour la banque. Ensuite, le budget 2027 vient d'être adopté et il modifie en profondeur les règles du prêt à taux zéro, de la fiscalité des bailleurs et des aides à la rénovation. Enfin, le gouvernement n'exclut pas de nouveaux gels de crédits en début d'année, tandis que les commerçants de centre-ville tirent la sonnette d'alarme après la mobilisation d'hier.",
+    "filename": "ecoscope-2026-12-20.mp3",
+    "bytes": 5640349,
+    "duration": 352
+  },
+  {
     "guid": "ecoscope-2026-12-19",
     "date": "2026-12-19",
     "title": "ÉcoScope France — 19/12/2026 : Budget 2027 adopté, vente de SFR et pouvoir d'achat des salariés",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-08-01.mp3",
     "bytes": 5194817,
     "duration": 324
-  },
-  {
-    "guid": "ecoscope-2026-07-31",
-    "date": "2026-07-31",
-    "title": "ÉcoScope France — 31/07/2026 : Inflation en hausse, sécheresse agricole et financement des pompiers en question",
-    "description": "Au programme ce matin : l'inflation repart à la hausse en France, selon les chiffres publiés ce jour par l'Institut national de la statistique, l'INSEE. Le monde agricole tire la sonnette d'alarme face à une sécheresse que beaucoup d'exploitants décrivent comme la pire de leur carrière. Et enfin, les départements alertent sur leurs difficultés à financer les services de pompiers, alors que les besoins ne cessent de croître.",
-    "filename": "ecoscope-2026-07-31.mp3",
-    "bytes": 5523335,
-    "duration": 345
   }
 ]
