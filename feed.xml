@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 11:22:42 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:15:10 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 21/12/2026 : Budget 2027 et hausse d'impôts, crise du bâtiment, commerce en recul après les manifestations</title>
+      <description>Au programme ce matin : le Haut Conseil des finances publiques chiffre à vingt-sept milliards d'euros les hausses de prélèvements du budget 2027, adopté vendredi dernier. Ensuite, le secteur du bâtiment publie un bilan difficile avec vingt mille emplois perdus cette année. Et enfin, les commerçants des grandes villes ont enregistré une chute de quarante pour cent de leur chiffre d'affaires samedi dernier, en pleine période de fêtes.</description>
+      <itunes:summary>Au programme ce matin : le Haut Conseil des finances publiques chiffre à vingt-sept milliards d'euros les hausses de prélèvements du budget 2027, adopté vendredi dernier. Ensuite, le secteur du bâtiment publie un bilan difficile avec vingt mille emplois perdus cette année. Et enfin, les commerçants des grandes villes ont enregistré une chute de quarante pour cent de leur chiffre d'affaires samedi dernier, en pleine période de fêtes.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-21.mp3" length="5052316" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>315</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 20/12/2026 : Cyberattaques majeures, budget immobilier 2027 et gels de crédits en vue</title>
       <description>Au programme ce matin : deux cyberattaques d'ampleur touchent Leclerc et le Crédit Mutuel Arkéa, avec un préjudice réévalué à deux cent vingt millions d'euros pour la banque. Ensuite, le budget 2027 vient d'être adopté et il modifie en profondeur les règles du prêt à taux zéro, de la fiscalité des bailleurs et des aides à la rénovation. Enfin, le gouvernement n'exclut pas de nouveaux gels de crédits en début d'année, tandis que les commerçants de centre-ville tirent la sonnette d'alarme après la mobilisation d'hier.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-08-02</guid>
       <pubDate>Sun, 02 Aug 2026 07:00:00 +0200</pubDate>
       <itunes:duration>321</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 01/08/2026 : Bénéfices du CAC 40 en forte hausse, données de santé Doctolib et rebond automobile</title>
-      <description>Au programme ce matin : les grandes entreprises du CAC 40 affichent des profits en forte hausse au premier semestre, malgré un contexte géopolitique agité. Ensuite, Doctolib mobilise dès aujourd'hui les données médicales de cinquante millions de Français pour un projet d'intelligence artificielle, et ce choix soulève des questions sur la confidentialité. Enfin, le marché automobile français renoue avec la croissance en juillet, porté par l'électrique et des marques chinoises en progression rapide.</description>
-      <itunes:summary>Au programme ce matin : les grandes entreprises du CAC 40 affichent des profits en forte hausse au premier semestre, malgré un contexte géopolitique agité. Ensuite, Doctolib mobilise dès aujourd'hui les données médicales de cinquante millions de Français pour un projet d'intelligence artificielle, et ce choix soulève des questions sur la confidentialité. Enfin, le marché automobile français renoue avec la croissance en juillet, porté par l'électrique et des marques chinoises en progression rapide.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-08-01.mp3" length="5194817" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-08-01</guid>
-      <pubDate>Sat, 01 Aug 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>324</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

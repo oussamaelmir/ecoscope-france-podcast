@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-21",
+    "date": "2026-12-21",
+    "title": "ÉcoScope France — 21/12/2026 : Budget 2027 et hausse d'impôts, crise du bâtiment, commerce en recul après les manifestations",
+    "description": "Au programme ce matin : le Haut Conseil des finances publiques chiffre à vingt-sept milliards d'euros les hausses de prélèvements du budget 2027, adopté vendredi dernier. Ensuite, le secteur du bâtiment publie un bilan difficile avec vingt mille emplois perdus cette année. Et enfin, les commerçants des grandes villes ont enregistré une chute de quarante pour cent de leur chiffre d'affaires samedi dernier, en pleine période de fêtes.",
+    "filename": "ecoscope-2026-12-21.mp3",
+    "bytes": 5052316,
+    "duration": 315
+  },
+  {
     "guid": "ecoscope-2026-12-20",
     "date": "2026-12-20",
     "title": "ÉcoScope France — 20/12/2026 : Cyberattaques majeures, budget immobilier 2027 et gels de crédits en vue",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-08-02.mp3",
     "bytes": 5142566,
     "duration": 321
-  },
-  {
-    "guid": "ecoscope-2026-08-01",
-    "date": "2026-08-01",
-    "title": "ÉcoScope France — 01/08/2026 : Bénéfices du CAC 40 en forte hausse, données de santé Doctolib et rebond automobile",
-    "description": "Au programme ce matin : les grandes entreprises du CAC 40 affichent des profits en forte hausse au premier semestre, malgré un contexte géopolitique agité. Ensuite, Doctolib mobilise dès aujourd'hui les données médicales de cinquante millions de Français pour un projet d'intelligence artificielle, et ce choix soulève des questions sur la confidentialité. Enfin, le marché automobile français renoue avec la croissance en juillet, porté par l'électrique et des marques chinoises en progression rapide.",
-    "filename": "ecoscope-2026-08-01.mp3",
-    "bytes": 5194817,
-    "duration": 324
   }
 ]
