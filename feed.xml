@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 13:15:10 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:00:11 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 22/12/2026 : Stellantis en crise, cyberattaques en série et suppressions de postes chez France Travail</title>
+      <description>Au programme ce matin : l'usine Stellantis de Rennes reste fermée bien au-delà des fêtes, et la France bloque un accord européen sur l'automobile. Nous verrons aussi pourquoi une vague de cyberattaques préoccupe entreprises et banques à l'approche de Noël. Et enfin, France Travail va supprimer près de neuf cents postes en 2027, au moment même où le chômage est attendu en hausse.</description>
+      <itunes:summary>Au programme ce matin : l'usine Stellantis de Rennes reste fermée bien au-delà des fêtes, et la France bloque un accord européen sur l'automobile. Nous verrons aussi pourquoi une vague de cyberattaques préoccupe entreprises et banques à l'approche de Noël. Et enfin, France Travail va supprimer près de neuf cents postes en 2027, au moment même où le chômage est attendu en hausse.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-22.mp3" length="4966627" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>310</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 21/12/2026 : Budget 2027 et hausse d'impôts, crise du bâtiment, commerce en recul après les manifestations</title>
       <description>Au programme ce matin : le Haut Conseil des finances publiques chiffre à vingt-sept milliards d'euros les hausses de prélèvements du budget 2027, adopté vendredi dernier. Ensuite, le secteur du bâtiment publie un bilan difficile avec vingt mille emplois perdus cette année. Et enfin, les commerçants des grandes villes ont enregistré une chute de quarante pour cent de leur chiffre d'affaires samedi dernier, en pleine période de fêtes.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-08-03</guid>
       <pubDate>Mon, 03 Aug 2026 07:00:00 +0200</pubDate>
       <itunes:duration>337</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 02/08/2026 : Obligation d'étiquetage IA, sécheresse et pommes normandes, incendies en Gironde</title>
-      <description>Au programme ce matin : une nouvelle obligation européenne entre en vigueur aujourd'hui même, elle concerne toutes les entreprises qui utilisent l'intelligence artificielle pour produire des contenus. Ensuite, nous irons en Normandie, où la sécheresse menace sérieusement la récolte de pommes et toute la filière cidre et calvados. Et enfin, nous ferons le point sur la situation économique en Gironde, après plusieurs jours d'incendies et la reprise progressive du trafic ferroviaire.</description>
-      <itunes:summary>Au programme ce matin : une nouvelle obligation européenne entre en vigueur aujourd'hui même, elle concerne toutes les entreprises qui utilisent l'intelligence artificielle pour produire des contenus. Ensuite, nous irons en Normandie, où la sécheresse menace sérieusement la récolte de pommes et toute la filière cidre et calvados. Et enfin, nous ferons le point sur la situation économique en Gironde, après plusieurs jours d'incendies et la reprise progressive du trafic ferroviaire.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-08-02.mp3" length="5142566" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-08-02</guid>
-      <pubDate>Sun, 02 Aug 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>321</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-22",
+    "date": "2026-12-22",
+    "title": "ÉcoScope France — 22/12/2026 : Stellantis en crise, cyberattaques en série et suppressions de postes chez France Travail",
+    "description": "Au programme ce matin : l'usine Stellantis de Rennes reste fermée bien au-delà des fêtes, et la France bloque un accord européen sur l'automobile. Nous verrons aussi pourquoi une vague de cyberattaques préoccupe entreprises et banques à l'approche de Noël. Et enfin, France Travail va supprimer près de neuf cents postes en 2027, au moment même où le chômage est attendu en hausse.",
+    "filename": "ecoscope-2026-12-22.mp3",
+    "bytes": 4966627,
+    "duration": 310
+  },
+  {
     "guid": "ecoscope-2026-12-21",
     "date": "2026-12-21",
     "title": "ÉcoScope France — 21/12/2026 : Budget 2027 et hausse d'impôts, crise du bâtiment, commerce en recul après les manifestations",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-08-03.mp3",
     "bytes": 5405071,
     "duration": 337
-  },
-  {
-    "guid": "ecoscope-2026-08-02",
-    "date": "2026-08-02",
-    "title": "ÉcoScope France — 02/08/2026 : Obligation d'étiquetage IA, sécheresse et pommes normandes, incendies en Gironde",
-    "description": "Au programme ce matin : une nouvelle obligation européenne entre en vigueur aujourd'hui même, elle concerne toutes les entreprises qui utilisent l'intelligence artificielle pour produire des contenus. Ensuite, nous irons en Normandie, où la sécheresse menace sérieusement la récolte de pommes et toute la filière cidre et calvados. Et enfin, nous ferons le point sur la situation économique en Gironde, après plusieurs jours d'incendies et la reprise progressive du trafic ferroviaire.",
-    "filename": "ecoscope-2026-08-02.mp3",
-    "bytes": 5142566,
-    "duration": 321
   }
 ]
