@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-23",
+    "date": "2026-12-23",
+    "title": "ÉcoScope France — 23/12/2026 : Emprunt record, gel de crédits et Livret A en décollecte",
+    "description": "Au programme ce matin : la France prévoit d'emprunter un montant jamais atteint sur les marchés en 2027. Le gouvernement durcit également le gel des crédits des ministères pour l'année à venir. Et les Français continuent de retirer leur argent du Livret A, attirés par des placements jugés plus rémunérateurs.",
+    "filename": "ecoscope-2026-12-23.mp3",
+    "bytes": 4988300,
+    "duration": 311
+  },
+  {
     "guid": "ecoscope-2026-12-22",
     "date": "2026-12-22",
     "title": "ÉcoScope France — 22/12/2026 : Stellantis en crise, cyberattaques en série et suppressions de postes chez France Travail",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-08-04.mp3",
     "bytes": 5199819,
     "duration": 324
-  },
-  {
-    "guid": "ecoscope-2026-08-03",
-    "date": "2026-08-03",
-    "title": "ÉcoScope France — 03/08/2026 : Contrôle des investissements étrangers, chute du pétrole et TotalEnergies dans les renouvelables",
-    "description": "Au programme de cet épisode : le gouvernement durcit le contrôle des investissements étrangers dans les entreprises stratégiques. Les cours du pétrole décrochent de près de cinq pour cent après des annonces sur le dossier iranien. Et TotalEnergies annonce deux grandes transactions dans l'énergie renouvelable en Europe.",
-    "filename": "ecoscope-2026-08-03.mp3",
-    "bytes": 5405071,
-    "duration": 337
   }
 ]

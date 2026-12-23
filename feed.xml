@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 13:00:11 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:52 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 23/12/2026 : Emprunt record, gel de crédits et Livret A en décollecte</title>
+      <description>Au programme ce matin : la France prévoit d'emprunter un montant jamais atteint sur les marchés en 2027. Le gouvernement durcit également le gel des crédits des ministères pour l'année à venir. Et les Français continuent de retirer leur argent du Livret A, attirés par des placements jugés plus rémunérateurs.</description>
+      <itunes:summary>Au programme ce matin : la France prévoit d'emprunter un montant jamais atteint sur les marchés en 2027. Le gouvernement durcit également le gel des crédits des ministères pour l'année à venir. Et les Français continuent de retirer leur argent du Livret A, attirés par des placements jugés plus rémunérateurs.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-23.mp3" length="4988300" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>311</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 22/12/2026 : Stellantis en crise, cyberattaques en série et suppressions de postes chez France Travail</title>
       <description>Au programme ce matin : l'usine Stellantis de Rennes reste fermée bien au-delà des fêtes, et la France bloque un accord européen sur l'automobile. Nous verrons aussi pourquoi une vague de cyberattaques préoccupe entreprises et banques à l'approche de Noël. Et enfin, France Travail va supprimer près de neuf cents postes en 2027, au moment même où le chômage est attendu en hausse.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-08-04</guid>
       <pubDate>Tue, 04 Aug 2026 07:00:00 +0200</pubDate>
       <itunes:duration>324</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 03/08/2026 : Contrôle des investissements étrangers, chute du pétrole et TotalEnergies dans les renouvelables</title>
-      <description>Au programme de cet épisode : le gouvernement durcit le contrôle des investissements étrangers dans les entreprises stratégiques. Les cours du pétrole décrochent de près de cinq pour cent après des annonces sur le dossier iranien. Et TotalEnergies annonce deux grandes transactions dans l'énergie renouvelable en Europe.</description>
-      <itunes:summary>Au programme de cet épisode : le gouvernement durcit le contrôle des investissements étrangers dans les entreprises stratégiques. Les cours du pétrole décrochent de près de cinq pour cent après des annonces sur le dossier iranien. Et TotalEnergies annonce deux grandes transactions dans l'énergie renouvelable en Europe.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-08-03.mp3" length="5405071" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-08-03</guid>
-      <pubDate>Mon, 03 Aug 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>337</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
