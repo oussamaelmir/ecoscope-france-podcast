@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-24",
+    "date": "2026-12-24",
+    "title": "ÉcoScope France — 24/12/2026 : Forfaits hospitaliers en hausse, Stellantis ferme Rennes et titres-restaurant pérennisés",
+    "description": "Au programme aujourd'hui : le gouvernement annonce une nouvelle hausse des forfaits hospitaliers, qui pourrait atteindre jusqu'à cinquante pour cent de hausse cumulée en moins d'un an. Du côté de l'industrie automobile, l'usine Stellantis de Rennes va fermer tout le mois de février, prolongeant une longue série de chômage partiel. Et enfin, bonne nouvelle pour les salariés : la loi pérennisant l'utilisation des titres-restaurant dans les supermarchés est officiellement promulguée.",
+    "filename": "ecoscope-2026-12-24.mp3",
+    "bytes": 5109985,
+    "duration": 319
+  },
+  {
     "guid": "ecoscope-2026-12-23",
     "date": "2026-12-23",
     "title": "ÉcoScope France — 23/12/2026 : Emprunt record, gel de crédits et Livret A en décollecte",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-08-21.mp3",
     "bytes": 5002958,
     "duration": 312
-  },
-  {
-    "guid": "ecoscope-2026-08-04",
-    "date": "2026-08-04",
-    "title": "ÉcoScope France — 04/08/2026 : Réacteurs nucléaires à l'arrêt, gigafactories en difficulté et gazole en hausse",
-    "description": "Au programme ce matin : la canicule force EDF à mettre à l'arrêt trois réacteurs nucléaires, faute de débit suffisant dans la Meuse et la Moselle. Ensuite, les gigafactories de batteries électriques dans les Hauts-de-France traversent de sérieuses difficultés industrielles. Et enfin, le prix du gazole à la pompe a bondi de 35 centimes en un mois et s'approche de son niveau record.",
-    "filename": "ecoscope-2026-08-04.mp3",
-    "bytes": 5199819,
-    "duration": 324
   }
 ]
