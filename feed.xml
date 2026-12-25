@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 12:52:45 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:45:40 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 25/12/2026 : Fermeture du BHV, cyberattaque au ministère de l'Intérieur et taxe sur les logements vacants</title>
+      <description>Au programme de cet épisode : la fermeture imminente du BHV Marais, grand magasin emblématique de Paris, placé en route vers la liquidation judiciaire. Puis, une cyberattaque contre des systèmes informatiques du ministère de l'Intérieur, qui perturbe notamment le paiement des amendes en ligne. Et enfin, l'entrée en vigueur au premier janvier d'une nouvelle taxe sur les logements vacants, pouvant atteindre soixante pour cent à Lyon.</description>
+      <itunes:summary>Au programme de cet épisode : la fermeture imminente du BHV Marais, grand magasin emblématique de Paris, placé en route vers la liquidation judiciaire. Puis, une cyberattaque contre des systèmes informatiques du ministère de l'Intérieur, qui perturbe notamment le paiement des amendes en ligne. Et enfin, l'entrée en vigueur au premier janvier d'une nouvelle taxe sur les logements vacants, pouvant atteindre soixante pour cent à Lyon.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-25.mp3" length="4954100" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>309</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 24/12/2026 : Forfaits hospitaliers en hausse, Stellantis ferme Rennes et titres-restaurant pérennisés</title>
       <description>Au programme aujourd'hui : le gouvernement annonce une nouvelle hausse des forfaits hospitaliers, qui pourrait atteindre jusqu'à cinquante pour cent de hausse cumulée en moins d'un an. Du côté de l'industrie automobile, l'usine Stellantis de Rennes va fermer tout le mois de février, prolongeant une longue série de chômage partiel. Et enfin, bonne nouvelle pour les salariés : la loi pérennisant l'utilisation des titres-restaurant dans les supermarchés est officiellement promulguée.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-21</guid>
       <pubDate>Wed, 21 Oct 2026 07:00:00 +0200</pubDate>
       <itunes:duration>366</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 21/08/2026 : Piratage de l'État, retraite par capitalisation et filière poulet en crise</title>
-      <description>Au programme ce matin : les données fiscales et scolaires de centaines de milliers de Français piratées en une semaine, un débat sur la retraite par capitalisation qui dépasse désormais les clivages politiques traditionnels, et une filière poulet française qui peine à suivre une demande record. Trois sujets qui touchent directement le quotidien des ménages et des entreprises.</description>
-      <itunes:summary>Au programme ce matin : les données fiscales et scolaires de centaines de milliers de Français piratées en une semaine, un débat sur la retraite par capitalisation qui dépasse désormais les clivages politiques traditionnels, et une filière poulet française qui peine à suivre une demande record. Trois sujets qui touchent directement le quotidien des ménages et des entreprises.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-08-21.mp3" length="5002958" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-08-21</guid>
-      <pubDate>Fri, 21 Aug 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>312</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

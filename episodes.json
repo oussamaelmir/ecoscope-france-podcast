@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-25",
+    "date": "2026-12-25",
+    "title": "ÉcoScope France — 25/12/2026 : Fermeture du BHV, cyberattaque au ministère de l'Intérieur et taxe sur les logements vacants",
+    "description": "Au programme de cet épisode : la fermeture imminente du BHV Marais, grand magasin emblématique de Paris, placé en route vers la liquidation judiciaire. Puis, une cyberattaque contre des systèmes informatiques du ministère de l'Intérieur, qui perturbe notamment le paiement des amendes en ligne. Et enfin, l'entrée en vigueur au premier janvier d'une nouvelle taxe sur les logements vacants, pouvant atteindre soixante pour cent à Lyon.",
+    "filename": "ecoscope-2026-12-25.mp3",
+    "bytes": 4954100,
+    "duration": 309
+  },
+  {
     "guid": "ecoscope-2026-12-24",
     "date": "2026-12-24",
     "title": "ÉcoScope France — 24/12/2026 : Forfaits hospitaliers en hausse, Stellantis ferme Rennes et titres-restaurant pérennisés",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-21.mp3",
     "bytes": 5857745,
     "duration": 366
-  },
-  {
-    "guid": "ecoscope-2026-08-21",
-    "date": "2026-08-21",
-    "title": "ÉcoScope France — 21/08/2026 : Piratage de l'État, retraite par capitalisation et filière poulet en crise",
-    "description": "Au programme ce matin : les données fiscales et scolaires de centaines de milliers de Français piratées en une semaine, un débat sur la retraite par capitalisation qui dépasse désormais les clivages politiques traditionnels, et une filière poulet française qui peine à suivre une demande record. Trois sujets qui touchent directement le quotidien des ménages et des entreprises.",
-    "filename": "ecoscope-2026-08-21.mp3",
-    "bytes": 5002958,
-    "duration": 312
   }
 ]
