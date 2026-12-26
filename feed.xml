@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 12:45:40 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:15:26 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 26/12/2026 : Déficit public, choc énergétique mondial et classement économique de l'OCDE</title>
+      <description>Au programme ce matin : Bercy mandate quatre économistes pour chiffrer des pistes de réduction du déficit, à quelques mois de la présidentielle. Ensuite, la guerre en Iran a alourdi la facture énergétique mondiale de près de 680 milliards de dollars, avec des conséquences directes sur les ménages français. Et enfin, la France dégringole de 23 places dans le classement annuel du magazine The Economist, pendant que la Slovénie est sacrée économie de l'année.</description>
+      <itunes:summary>Au programme ce matin : Bercy mandate quatre économistes pour chiffrer des pistes de réduction du déficit, à quelques mois de la présidentielle. Ensuite, la guerre en Iran a alourdi la facture énergétique mondiale de près de 680 milliards de dollars, avec des conséquences directes sur les ménages français. Et enfin, la France dégringole de 23 places dans le classement annuel du magazine The Economist, pendant que la Slovénie est sacrée économie de l'année.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-26.mp3" length="5410055" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>338</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 25/12/2026 : Fermeture du BHV, cyberattaque au ministère de l'Intérieur et taxe sur les logements vacants</title>
       <description>Au programme de cet épisode : la fermeture imminente du BHV Marais, grand magasin emblématique de Paris, placé en route vers la liquidation judiciaire. Puis, une cyberattaque contre des systèmes informatiques du ministère de l'Intérieur, qui perturbe notamment le paiement des amendes en ligne. Et enfin, l'entrée en vigueur au premier janvier d'une nouvelle taxe sur les logements vacants, pouvant atteindre soixante pour cent à Lyon.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-22</guid>
       <pubDate>Thu, 22 Oct 2026 07:00:00 +0200</pubDate>
       <itunes:duration>328</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 21/10/2026 : Taux d'emprunt à 5 pour cent, impact des violences du 17 octobre, et ponction sur l'Assurance chômage</title>
-      <description>Au programme ce matin : le taux auquel la France emprunte à dix ans franchit pour la première fois depuis 2002 le seuil symbolique de cinq pour cent. Nous ferons également le point sur les conséquences économiques des violences du 17 octobre, entre factures salées pour les commerçants et nouvelles inquiétudes avant le 24 octobre. Et enfin, l'Unédic alerte sur un déficit prévu de six cents millions d'euros en 2027, conséquence directe d'une ponction de l'État sur ses recettes.</description>
-      <itunes:summary>Au programme ce matin : le taux auquel la France emprunte à dix ans franchit pour la première fois depuis 2002 le seuil symbolique de cinq pour cent. Nous ferons également le point sur les conséquences économiques des violences du 17 octobre, entre factures salées pour les commerçants et nouvelles inquiétudes avant le 24 octobre. Et enfin, l'Unédic alerte sur un déficit prévu de six cents millions d'euros en 2027, conséquence directe d'une ponction de l'État sur ses recettes.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-10-21.mp3" length="5857745" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-21</guid>
-      <pubDate>Wed, 21 Oct 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>366</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

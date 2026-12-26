@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-26",
+    "date": "2026-12-26",
+    "title": "ÉcoScope France — 26/12/2026 : Déficit public, choc énergétique mondial et classement économique de l'OCDE",
+    "description": "Au programme ce matin : Bercy mandate quatre économistes pour chiffrer des pistes de réduction du déficit, à quelques mois de la présidentielle. Ensuite, la guerre en Iran a alourdi la facture énergétique mondiale de près de 680 milliards de dollars, avec des conséquences directes sur les ménages français. Et enfin, la France dégringole de 23 places dans le classement annuel du magazine The Economist, pendant que la Slovénie est sacrée économie de l'année.",
+    "filename": "ecoscope-2026-12-26.mp3",
+    "bytes": 5410055,
+    "duration": 338
+  },
+  {
     "guid": "ecoscope-2026-12-25",
     "date": "2026-12-25",
     "title": "ÉcoScope France — 25/12/2026 : Fermeture du BHV, cyberattaque au ministère de l'Intérieur et taxe sur les logements vacants",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-22.mp3",
     "bytes": 5254102,
     "duration": 328
-  },
-  {
-    "guid": "ecoscope-2026-10-21",
-    "date": "2026-10-21",
-    "title": "ÉcoScope France — 21/10/2026 : Taux d'emprunt à 5 pour cent, impact des violences du 17 octobre, et ponction sur l'Assurance chômage",
-    "description": "Au programme ce matin : le taux auquel la France emprunte à dix ans franchit pour la première fois depuis 2002 le seuil symbolique de cinq pour cent. Nous ferons également le point sur les conséquences économiques des violences du 17 octobre, entre factures salées pour les commerçants et nouvelles inquiétudes avant le 24 octobre. Et enfin, l'Unédic alerte sur un déficit prévu de six cents millions d'euros en 2027, conséquence directe d'une ponction de l'État sur ses recettes.",
-    "filename": "ecoscope-2026-10-21.mp3",
-    "bytes": 5857745,
-    "duration": 366
   }
 ]
