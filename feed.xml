@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 12:15:26 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:24:06 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 27/12/2026 : Farm Bill américain, fermeture du BHV et nouveau déblocage du PER</title>
+      <description>Au programme aujourd'hui : une loi agricole américaine menace les appellations fromagères et charcutières européennes, et notamment françaises. Le Bazar de l'Hôtel de Ville ferme définitivement ses portes ce soir après cent soixante-dix ans d'existence. Et dès demain, les parents d'un enfant en situation de handicap pourront débloquer leur plan d'épargne retraite de façon anticipée.</description>
+      <itunes:summary>Au programme aujourd'hui : une loi agricole américaine menace les appellations fromagères et charcutières européennes, et notamment françaises. Le Bazar de l'Hôtel de Ville ferme définitivement ses portes ce soir après cent soixante-dix ans d'existence. Et dès demain, les parents d'un enfant en situation de handicap pourront débloquer leur plan d'épargne retraite de façon anticipée.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-27.mp3" length="5033458" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>314</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 26/12/2026 : Déficit public, choc énergétique mondial et classement économique de l'OCDE</title>
       <description>Au programme ce matin : Bercy mandate quatre économistes pour chiffrer des pistes de réduction du déficit, à quelques mois de la présidentielle. Ensuite, la guerre en Iran a alourdi la facture énergétique mondiale de près de 680 milliards de dollars, avec des conséquences directes sur les ménages français. Et enfin, la France dégringole de 23 places dans le classement annuel du magazine The Economist, pendant que la Slovénie est sacrée économie de l'année.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-23</guid>
       <pubDate>Fri, 23 Oct 2026 07:00:00 +0200</pubDate>
       <itunes:duration>325</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 22/10/2026 : OAT à 5 %, mobilisation sociale et crise locative</title>
-      <description>Au programme ce matin : la France emprunte désormais plus cher que les États-Unis, une situation inédite depuis mai 2013, et l'agence Moody's est attendue sur la note souveraine française. Nous verrons aussi comment commerçants et syndicats se préparent à la mobilisation de samedi, à la veille d'un possible appel à la grève générale le 5 novembre. Et enfin, le président d'Orpi tire la sonnette d'alarme sur le marché locatif français, où l'offre continue de se contracter.</description>
-      <itunes:summary>Au programme ce matin : la France emprunte désormais plus cher que les États-Unis, une situation inédite depuis mai 2013, et l'agence Moody's est attendue sur la note souveraine française. Nous verrons aussi comment commerçants et syndicats se préparent à la mobilisation de samedi, à la veille d'un possible appel à la grève générale le 5 novembre. Et enfin, le président d'Orpi tire la sonnette d'alarme sur le marché locatif français, où l'offre continue de se contracter.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-10-22.mp3" length="5254102" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-22</guid>
-      <pubDate>Thu, 22 Oct 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>328</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

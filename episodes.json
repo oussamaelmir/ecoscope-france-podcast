@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-27",
+    "date": "2026-12-27",
+    "title": "ÉcoScope France — 27/12/2026 : Farm Bill américain, fermeture du BHV et nouveau déblocage du PER",
+    "description": "Au programme aujourd'hui : une loi agricole américaine menace les appellations fromagères et charcutières européennes, et notamment françaises. Le Bazar de l'Hôtel de Ville ferme définitivement ses portes ce soir après cent soixante-dix ans d'existence. Et dès demain, les parents d'un enfant en situation de handicap pourront débloquer leur plan d'épargne retraite de façon anticipée.",
+    "filename": "ecoscope-2026-12-27.mp3",
+    "bytes": 5033458,
+    "duration": 314
+  },
+  {
     "guid": "ecoscope-2026-12-26",
     "date": "2026-12-26",
     "title": "ÉcoScope France — 26/12/2026 : Déficit public, choc énergétique mondial et classement économique de l'OCDE",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-23.mp3",
     "bytes": 5202283,
     "duration": 325
-  },
-  {
-    "guid": "ecoscope-2026-10-22",
-    "date": "2026-10-22",
-    "title": "ÉcoScope France — 22/10/2026 : OAT à 5 %, mobilisation sociale et crise locative",
-    "description": "Au programme ce matin : la France emprunte désormais plus cher que les États-Unis, une situation inédite depuis mai 2013, et l'agence Moody's est attendue sur la note souveraine française. Nous verrons aussi comment commerçants et syndicats se préparent à la mobilisation de samedi, à la veille d'un possible appel à la grève générale le 5 novembre. Et enfin, le président d'Orpi tire la sonnette d'alarme sur le marché locatif français, où l'offre continue de se contracter.",
-    "filename": "ecoscope-2026-10-22.mp3",
-    "bytes": 5254102,
-    "duration": 328
   }
 ]
