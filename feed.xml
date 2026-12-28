@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 12:24:06 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:37:46 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 28/12/2026 : Paracétamol made in France, cyberattaque Mistral AI et autoroute A69</title>
+      <description>Au menu ce matin : le paracétamol fabriqué en France arrive en pharmacie dès juillet 2027, grâce à un investissement de cent vingt millions d'euros dans une usine iséroise. Mistral AI, la grande start-up française d'intelligence artificielle, confirme avoir subi une cyberattaque, avec une enquête ouverte à Paris. Et l'autoroute A69 entre Toulouse et Castres, ouverte il y a moins de deux mois, est déjà boudée par de nombreux automobilistes en raison de son tarif.</description>
+      <itunes:summary>Au menu ce matin : le paracétamol fabriqué en France arrive en pharmacie dès juillet 2027, grâce à un investissement de cent vingt millions d'euros dans une usine iséroise. Mistral AI, la grande start-up française d'intelligence artificielle, confirme avoir subi une cyberattaque, avec une enquête ouverte à Paris. Et l'autoroute A69 entre Toulouse et Castres, ouverte il y a moins de deux mois, est déjà boudée par de nombreux automobilistes en raison de son tarif.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-28.mp3" length="5448074" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>340</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 27/12/2026 : Farm Bill américain, fermeture du BHV et nouveau déblocage du PER</title>
       <description>Au programme aujourd'hui : une loi agricole américaine menace les appellations fromagères et charcutières européennes, et notamment françaises. Le Bazar de l'Hôtel de Ville ferme définitivement ses portes ce soir après cent soixante-dix ans d'existence. Et dès demain, les parents d'un enfant en situation de handicap pourront débloquer leur plan d'épargne retraite de façon anticipée.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-24</guid>
       <pubDate>Sat, 24 Oct 2026 07:00:00 +0200</pubDate>
       <itunes:duration>307</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 23/10/2026 : Smic en débat, dette sous pression, tempête Austen</title>
-      <description>Au programme aujourd'hui : le débat sur une revalorisation anticipée du salaire minimum interprofessionnel de croissance, le Smic, qui oppose syndicats, patronat et gouvernement. Ensuite, nous ferons le point sur la pression croissante qui pèse sur la dette française, après la décision de l'agence Moody's. Et enfin, nous verrons les conséquences économiques de la tempête Austen, qui a frappé le nord-ouest de la France cette nuit.</description>
-      <itunes:summary>Au programme aujourd'hui : le débat sur une revalorisation anticipée du salaire minimum interprofessionnel de croissance, le Smic, qui oppose syndicats, patronat et gouvernement. Ensuite, nous ferons le point sur la pression croissante qui pèse sur la dette française, après la décision de l'agence Moody's. Et enfin, nous verrons les conséquences économiques de la tempête Austen, qui a frappé le nord-ouest de la France cette nuit.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-10-23.mp3" length="5202283" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-23</guid>
-      <pubDate>Fri, 23 Oct 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>325</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

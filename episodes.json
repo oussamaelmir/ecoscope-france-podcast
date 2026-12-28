@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-28",
+    "date": "2026-12-28",
+    "title": "ÉcoScope France — 28/12/2026 : Paracétamol made in France, cyberattaque Mistral AI et autoroute A69",
+    "description": "Au menu ce matin : le paracétamol fabriqué en France arrive en pharmacie dès juillet 2027, grâce à un investissement de cent vingt millions d'euros dans une usine iséroise. Mistral AI, la grande start-up française d'intelligence artificielle, confirme avoir subi une cyberattaque, avec une enquête ouverte à Paris. Et l'autoroute A69 entre Toulouse et Castres, ouverte il y a moins de deux mois, est déjà boudée par de nombreux automobilistes en raison de son tarif.",
+    "filename": "ecoscope-2026-12-28.mp3",
+    "bytes": 5448074,
+    "duration": 340
+  },
+  {
     "guid": "ecoscope-2026-12-27",
     "date": "2026-12-27",
     "title": "ÉcoScope France — 27/12/2026 : Farm Bill américain, fermeture du BHV et nouveau déblocage du PER",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-24.mp3",
     "bytes": 4926472,
     "duration": 307
-  },
-  {
-    "guid": "ecoscope-2026-10-23",
-    "date": "2026-10-23",
-    "title": "ÉcoScope France — 23/10/2026 : Smic en débat, dette sous pression, tempête Austen",
-    "description": "Au programme aujourd'hui : le débat sur une revalorisation anticipée du salaire minimum interprofessionnel de croissance, le Smic, qui oppose syndicats, patronat et gouvernement. Ensuite, nous ferons le point sur la pression croissante qui pèse sur la dette française, après la décision de l'agence Moody's. Et enfin, nous verrons les conséquences économiques de la tempête Austen, qui a frappé le nord-ouest de la France cette nuit.",
-    "filename": "ecoscope-2026-10-23.mp3",
-    "bytes": 5202283,
-    "duration": 325
   }
 ]
