@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-29",
+    "date": "2026-12-29",
+    "title": "ÉcoScope France — 29/12/2026 : Hausse du gaz, panne de TGV et gel des tarifs Intercités",
+    "description": "Au programme ce matin : plusieurs changements entrent en vigueur le 1er janvier, dont une hausse du prix du gaz et une modification des remboursements de l'Assurance maladie. Côté transports, la panne d'un TGV Paris-Toulon perturbe encore aujourd'hui la ligne à grande vitesse Sud-Est. Et enfin, le gouvernement annonce un gel des tarifs sur deux lignes Intercités pour la deuxième année consécutive.",
+    "filename": "ecoscope-2026-12-29.mp3",
+    "bytes": 4906374,
+    "duration": 306
+  },
+  {
     "guid": "ecoscope-2026-12-28",
     "date": "2026-12-28",
     "title": "ÉcoScope France — 28/12/2026 : Paracétamol made in France, cyberattaque Mistral AI et autoroute A69",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-25.mp3",
     "bytes": 4786861,
     "duration": 299
-  },
-  {
-    "guid": "ecoscope-2026-10-24",
-    "date": "2026-10-24",
-    "title": "ÉcoScope France — 24/10/2026 : Note Moody's maintenue, Gifi en redressement, commandes d'armement record",
-    "description": "Ce soir, l'agence Moody's a créé la surprise en maintenant la note souveraine de la France, alors qu'une dégradation était largement anticipée. Par ailleurs, l'enseigne Gifi a demandé son placement en redressement judiciaire, menaçant six mille emplois. Et du côté de la défense, la Direction générale de l'armement affiche des commandes sans précédent depuis le début de l'année.",
-    "filename": "ecoscope-2026-10-24.mp3",
-    "bytes": 4926472,
-    "duration": 307
   }
 ]

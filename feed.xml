@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 14:37:46 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:59:11 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 29/12/2026 : Hausse du gaz, panne de TGV et gel des tarifs Intercités</title>
+      <description>Au programme ce matin : plusieurs changements entrent en vigueur le 1er janvier, dont une hausse du prix du gaz et une modification des remboursements de l'Assurance maladie. Côté transports, la panne d'un TGV Paris-Toulon perturbe encore aujourd'hui la ligne à grande vitesse Sud-Est. Et enfin, le gouvernement annonce un gel des tarifs sur deux lignes Intercités pour la deuxième année consécutive.</description>
+      <itunes:summary>Au programme ce matin : plusieurs changements entrent en vigueur le 1er janvier, dont une hausse du prix du gaz et une modification des remboursements de l'Assurance maladie. Côté transports, la panne d'un TGV Paris-Toulon perturbe encore aujourd'hui la ligne à grande vitesse Sud-Est. Et enfin, le gouvernement annonce un gel des tarifs sur deux lignes Intercités pour la deuxième année consécutive.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-29.mp3" length="4906374" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>306</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 28/12/2026 : Paracétamol made in France, cyberattaque Mistral AI et autoroute A69</title>
       <description>Au menu ce matin : le paracétamol fabriqué en France arrive en pharmacie dès juillet 2027, grâce à un investissement de cent vingt millions d'euros dans une usine iséroise. Mistral AI, la grande start-up française d'intelligence artificielle, confirme avoir subi une cyberattaque, avec une enquête ouverte à Paris. Et l'autoroute A69 entre Toulouse et Castres, ouverte il y a moins de deux mois, est déjà boudée par de nombreux automobilistes en raison de son tarif.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-25</guid>
       <pubDate>Sun, 25 Oct 2026 07:00:00 +0100</pubDate>
       <itunes:duration>299</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 24/10/2026 : Note Moody's maintenue, Gifi en redressement, commandes d'armement record</title>
-      <description>Ce soir, l'agence Moody's a créé la surprise en maintenant la note souveraine de la France, alors qu'une dégradation était largement anticipée. Par ailleurs, l'enseigne Gifi a demandé son placement en redressement judiciaire, menaçant six mille emplois. Et du côté de la défense, la Direction générale de l'armement affiche des commandes sans précédent depuis le début de l'année.</description>
-      <itunes:summary>Ce soir, l'agence Moody's a créé la surprise en maintenant la note souveraine de la France, alors qu'une dégradation était largement anticipée. Par ailleurs, l'enseigne Gifi a demandé son placement en redressement judiciaire, menaçant six mille emplois. Et du côté de la défense, la Direction générale de l'armement affiche des commandes sans précédent depuis le début de l'année.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-10-24.mp3" length="4926472" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-24</guid>
-      <pubDate>Sat, 24 Oct 2026 07:00:00 +0200</pubDate>
-      <itunes:duration>307</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
