@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-30",
+    "date": "2026-12-30",
+    "title": "ÉcoScope France — 30/12/2026 : Budget 2027 au Conseil constitutionnel, cyberattaques de l'État et recyclage textile",
+    "description": "Au programme aujourd'hui : le Conseil constitutionnel examine onze recours sur le budget 2027, et sa décision conditionne la promulgation du texte avant la fin de l'année. Nous ferons également le point sur la vague de cyberattaques qui vise les administrations françaises, et sur les nouvelles obligations imposées aux marques de mode en matière de recyclage textile, qui entrent en vigueur dans deux jours.",
+    "filename": "ecoscope-2026-12-30.mp3",
+    "bytes": 5578097,
+    "duration": 348
+  },
+  {
     "guid": "ecoscope-2026-12-29",
     "date": "2026-12-29",
     "title": "ÉcoScope France — 29/12/2026 : Hausse du gaz, panne de TGV et gel des tarifs Intercités",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-26.mp3",
     "bytes": 5023864,
     "duration": 313
-  },
-  {
-    "guid": "ecoscope-2026-10-25",
-    "date": "2026-10-25",
-    "title": "ÉcoScope France — 25/10/2026 : Smic anticipé, budget défense en péril, billets d'avion en hausse",
-    "description": "Au programme ce matin : le gouvernement envisage une revalorisation anticipée du Smic, avant même le premier janvier. Côté défense, l'absence de budget voté pour 2027 ferait peser un risque sérieux sur les commandes militaires. Et enfin, les billets d'avion pourraient encore grimper l'an prochain, selon le patron de Ryanair.",
-    "filename": "ecoscope-2026-10-25.mp3",
-    "bytes": 4786861,
-    "duration": 299
   }
 ]

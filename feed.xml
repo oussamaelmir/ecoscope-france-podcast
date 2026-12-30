@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 13:59:11 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:10:56 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 30/12/2026 : Budget 2027 au Conseil constitutionnel, cyberattaques de l'État et recyclage textile</title>
+      <description>Au programme aujourd'hui : le Conseil constitutionnel examine onze recours sur le budget 2027, et sa décision conditionne la promulgation du texte avant la fin de l'année. Nous ferons également le point sur la vague de cyberattaques qui vise les administrations françaises, et sur les nouvelles obligations imposées aux marques de mode en matière de recyclage textile, qui entrent en vigueur dans deux jours.</description>
+      <itunes:summary>Au programme aujourd'hui : le Conseil constitutionnel examine onze recours sur le budget 2027, et sa décision conditionne la promulgation du texte avant la fin de l'année. Nous ferons également le point sur la vague de cyberattaques qui vise les administrations françaises, et sur les nouvelles obligations imposées aux marques de mode en matière de recyclage textile, qui entrent en vigueur dans deux jours.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-30.mp3" length="5578097" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>348</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 29/12/2026 : Hausse du gaz, panne de TGV et gel des tarifs Intercités</title>
       <description>Au programme ce matin : plusieurs changements entrent en vigueur le 1er janvier, dont une hausse du prix du gaz et une modification des remboursements de l'Assurance maladie. Côté transports, la panne d'un TGV Paris-Toulon perturbe encore aujourd'hui la ligne à grande vitesse Sud-Est. Et enfin, le gouvernement annonce un gel des tarifs sur deux lignes Intercités pour la deuxième année consécutive.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-26</guid>
       <pubDate>Mon, 26 Oct 2026 07:00:00 +0100</pubDate>
       <itunes:duration>313</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 25/10/2026 : Smic anticipé, budget défense en péril, billets d'avion en hausse</title>
-      <description>Au programme ce matin : le gouvernement envisage une revalorisation anticipée du Smic, avant même le premier janvier. Côté défense, l'absence de budget voté pour 2027 ferait peser un risque sérieux sur les commandes militaires. Et enfin, les billets d'avion pourraient encore grimper l'an prochain, selon le patron de Ryanair.</description>
-      <itunes:summary>Au programme ce matin : le gouvernement envisage une revalorisation anticipée du Smic, avant même le premier janvier. Côté défense, l'absence de budget voté pour 2027 ferait peser un risque sérieux sur les commandes militaires. Et enfin, les billets d'avion pourraient encore grimper l'an prochain, selon le patron de Ryanair.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-10-25.mp3" length="4786861" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-25</guid>
-      <pubDate>Sun, 25 Oct 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>299</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
