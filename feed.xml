@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 13:10:56 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:40:07 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 31/12/2026 : Cyberattaques sur les services fiscaux, hausse du prélèvement sur les allocations chômage et réduction des remboursements de la Sécurité sociale</title>
+      <description>Au programme ce soir : des cyberattaques ont forcé la fermeture préventive du site des impôts et du portail des permis de conduire, une hausse du prélèvement sur les allocations chômage entre en vigueur dès demain, et plusieurs catégories de soins seront moins bien remboursées par l'Assurance maladie à partir du premier janvier. Trois sujets qui touchent directement le quotidien de millions de Français en ce début d'année.</description>
+      <itunes:summary>Au programme ce soir : des cyberattaques ont forcé la fermeture préventive du site des impôts et du portail des permis de conduire, une hausse du prélèvement sur les allocations chômage entre en vigueur dès demain, et plusieurs catégories de soins seront moins bien remboursées par l'Assurance maladie à partir du premier janvier. Trois sujets qui touchent directement le quotidien de millions de Français en ce début d'année.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-12-31.mp3" length="5513009" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>344</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 30/12/2026 : Budget 2027 au Conseil constitutionnel, cyberattaques de l'État et recyclage textile</title>
       <description>Au programme aujourd'hui : le Conseil constitutionnel examine onze recours sur le budget 2027, et sa décision conditionne la promulgation du texte avant la fin de l'année. Nous ferons également le point sur la vague de cyberattaques qui vise les administrations françaises, et sur les nouvelles obligations imposées aux marques de mode en matière de recyclage textile, qui entrent en vigueur dans deux jours.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-27</guid>
       <pubDate>Tue, 27 Oct 2026 07:00:00 +0100</pubDate>
       <itunes:duration>301</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 26/10/2026 : Commerce sous pression, budget fragilisé et tensions sur les prix alimentaires</title>
-      <description>Au programme ce matin : les commerçants tirent la sonnette d'alarme face aux manifestations à répétition, à l'approche des fêtes de fin d'année. Nous ferons également le point sur les perspectives économiques françaises, entre budget incertain et note souveraine maintenue par Moody's. Et nous terminerons avec les négociations sur les prix alimentaires, qui s'annoncent particulièrement tendues à Bercy cette semaine.</description>
-      <itunes:summary>Au programme ce matin : les commerçants tirent la sonnette d'alarme face aux manifestations à répétition, à l'approche des fêtes de fin d'année. Nous ferons également le point sur les perspectives économiques françaises, entre budget incertain et note souveraine maintenue par Moody's. Et nous terminerons avec les négociations sur les prix alimentaires, qui s'annoncent particulièrement tendues à Bercy cette semaine.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-10-26.mp3" length="5023864" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>313</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
