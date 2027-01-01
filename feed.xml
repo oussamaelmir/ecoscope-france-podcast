@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-france-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 13:40:07 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:07:10 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope France — 01/01/2027 : Embargo sur le GNL russe, marché auto en hausse et bilan économique 2026</title>
+      <description>Au programme ce matin : l'Union européenne franchit une étape majeure dans son divorce avec le gaz russe, avec l'entrée en vigueur d'un embargo sur le gaz naturel liquéfié. Nous ferons ensuite le point sur les ventes de voitures neuves en France, qui ont rebondi en 2026, non sans soulever des questions sur la compétitivité des constructeurs européens. Et nous clôturerons avec le bilan économique de l'année écoulée pour la France, une année marquée par une croissance atone et une dette en progression.</description>
+      <itunes:summary>Au programme ce matin : l'Union européenne franchit une étape majeure dans son divorce avec le gaz russe, avec l'entrée en vigueur d'un embargo sur le gaz naturel liquéfié. Nous ferons ensuite le point sur les ventes de voitures neuves en France, qui ont rebondi en 2026, non sans soulever des questions sur la compétitivité des constructeurs européens. Et nous clôturerons avec le bilan économique de l'année écoulée pour la France, une année marquée par une croissance atone et une dette en progression.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2027-01-01.mp3" length="5374523" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0100</pubDate>
+      <itunes:duration>335</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope France — 31/12/2026 : Cyberattaques sur les services fiscaux, hausse du prélèvement sur les allocations chômage et réduction des remboursements de la Sécurité sociale</title>
       <description>Au programme ce soir : des cyberattaques ont forcé la fermeture préventive du site des impôts et du portail des permis de conduire, une hausse du prélèvement sur les allocations chômage entre en vigueur dès demain, et plusieurs catégories de soins seront moins bien remboursées par l'Assurance maladie à partir du premier janvier. Trois sujets qui touchent directement le quotidien de millions de Français en ce début d'année.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-28</guid>
       <pubDate>Wed, 28 Oct 2026 07:00:00 +0100</pubDate>
       <itunes:duration>357</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope France — 27/10/2026 : Confiance des ménages au plus bas, les 5 milliards lycéens à financer, carburant et inflation alimentaire</title>
-      <description>Au programme de cet épisode : la confiance des ménages français atteint son niveau le plus bas depuis plus de treize ans, selon l'Institut national de la statistique et des études économiques, l'INSEE. Ensuite, le gouvernement cherche comment financer cinq milliards d'euros de mesures pour les lycées sans creuser le déficit public. Et enfin, la consommation de carburant s'effondre dans les stations-service, pendant que le patron de Coopérative U prévient d'une hausse des prix alimentaires dès le printemps.</description>
-      <itunes:summary>Au programme de cet épisode : la confiance des ménages français atteint son niveau le plus bas depuis plus de treize ans, selon l'Institut national de la statistique et des études économiques, l'INSEE. Ensuite, le gouvernement cherche comment financer cinq milliards d'euros de mesures pour les lycées sans creuser le déficit public. Et enfin, la consommation de carburant s'effondre dans les stations-service, pendant que le patron de Coopérative U prévient d'une hausse des prix alimentaires dès le printemps.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-france-podcast/episodes/ecoscope-2026-10-27.mp3" length="4828313" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>301</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

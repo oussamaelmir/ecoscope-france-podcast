@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2027-01-01",
+    "date": "2027-01-01",
+    "title": "ÉcoScope France — 01/01/2027 : Embargo sur le GNL russe, marché auto en hausse et bilan économique 2026",
+    "description": "Au programme ce matin : l'Union européenne franchit une étape majeure dans son divorce avec le gaz russe, avec l'entrée en vigueur d'un embargo sur le gaz naturel liquéfié. Nous ferons ensuite le point sur les ventes de voitures neuves en France, qui ont rebondi en 2026, non sans soulever des questions sur la compétitivité des constructeurs européens. Et nous clôturerons avec le bilan économique de l'année écoulée pour la France, une année marquée par une croissance atone et une dette en progression.",
+    "filename": "ecoscope-2027-01-01.mp3",
+    "bytes": 5374523,
+    "duration": 335
+  },
+  {
     "guid": "ecoscope-2026-12-31",
     "date": "2026-12-31",
     "title": "ÉcoScope France — 31/12/2026 : Cyberattaques sur les services fiscaux, hausse du prélèvement sur les allocations chômage et réduction des remboursements de la Sécurité sociale",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-28.mp3",
     "bytes": 5717722,
     "duration": 357
-  },
-  {
-    "guid": "ecoscope-2026-10-27",
-    "date": "2026-10-27",
-    "title": "ÉcoScope France — 27/10/2026 : Confiance des ménages au plus bas, les 5 milliards lycéens à financer, carburant et inflation alimentaire",
-    "description": "Au programme de cet épisode : la confiance des ménages français atteint son niveau le plus bas depuis plus de treize ans, selon l'Institut national de la statistique et des études économiques, l'INSEE. Ensuite, le gouvernement cherche comment financer cinq milliards d'euros de mesures pour les lycées sans creuser le déficit public. Et enfin, la consommation de carburant s'effondre dans les stations-service, pendant que le patron de Coopérative U prévient d'une hausse des prix alimentaires dès le printemps.",
-    "filename": "ecoscope-2026-10-27.mp3",
-    "bytes": 4828313,
-    "duration": 301
   }
 ]
