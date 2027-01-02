@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2027-01-02",
+    "date": "2027-01-02",
+    "title": "ÉcoScope France — 02/01/2027 : Mutuelles en hausse, impôts sur les arrêts de travail et vols suspendus au Moyen-Orient",
+    "description": "Au programme ce matin : les complémentaires santé augmentent leurs tarifs de sept pour cent en ce début d'année, et de plus en plus de Français renoncent à leur mutuelle. Nous verrons ensuite comment la loi de finances pour 2027 alourdit la fiscalité des indemnités journalières d'accident du travail. Et enfin, Air France suspend ses vols vers plusieurs destinations du Moyen-Orient après des frappes militaires sur l'Iran.",
+    "filename": "ecoscope-2027-01-02.mp3",
+    "bytes": 5424286,
+    "duration": 338
+  },
+  {
     "guid": "ecoscope-2027-01-01",
     "date": "2027-01-01",
     "title": "ÉcoScope France — 01/01/2027 : Embargo sur le GNL russe, marché auto en hausse et bilan économique 2026",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-30.mp3",
     "bytes": 5507402,
     "duration": 344
-  },
-  {
-    "guid": "ecoscope-2026-10-28",
-    "date": "2026-10-28",
-    "title": "ÉcoScope France — 28/10/2026 : Aide aux commerces, résultats de TotalEnergies et Stellantis, compétitivité industrielle française",
-    "description": "Au programme ce matin : le gouvernement dévoile ses mesures pour aider les commerces dégradés lors des violences des 17 et 24 octobre, et envisage une taxe spéciale pour financer les réparations. Ensuite, deux géants du CAC 40 publient des résultats très contrastés : TotalEnergies affiche des bénéfices portés par la flambée des prix de l'énergie, tandis que Stellantis reste dans le rouge. Enfin, deux signaux préoccupants sur la compétitivité industrielle française : Safran préfère investir au Royaume-Uni, et la Cour des comptes pointe une concentration massive des fonds du plan France 2030.",
-    "filename": "ecoscope-2026-10-28.mp3",
-    "bytes": 5717722,
-    "duration": 357
   }
 ]
